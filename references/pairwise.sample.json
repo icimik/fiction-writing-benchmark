@@ -1,0 +1,24 @@
+{
+  "record_type": "pairwise",
+  "benchmark_id": "fwb-v1",
+  "pair_id": "pw-001",
+  "task_id": "scene-001",
+  "task_family": "scene",
+  "judge_version": "judge-v1",
+  "candidate_a": {
+    "model_id": "model-a",
+    "run_id": "run-20260410-001"
+  },
+  "candidate_b": {
+    "model_id": "model-b",
+    "run_id": "run-20260410-001"
+  },
+  "winner": "candidate_b",
+  "tie": false,
+  "margin": 0.14,
+  "reason": {
+    "winner": "candidate_b 的结尾钩子更明确，且对白更像中文。",
+    "loser": "candidate_a 解释性稍多，收束偏软。"
+  }
+}
+

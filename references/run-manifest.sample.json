@@ -1,0 +1,43 @@
+{
+  "benchmark_id": "fwb-v1",
+  "suite_version": "v1",
+  "judge_version": "judge-v1",
+  "rubric_version": "rubric-v1",
+  "task_manifest": "references/tasks.sample.jsonl",
+  "models": [
+    {
+      "model_id": "model-a",
+      "label": "baseline",
+      "generation_params": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "seed": 42,
+        "max_tokens": 1200
+      }
+    },
+    {
+      "model_id": "model-b",
+      "label": "candidate",
+      "generation_params": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "seed": 42,
+        "max_tokens": 1200
+      }
+    }
+  ],
+  "run_policy": {
+    "sampling_mode": "single",
+    "n_repeats": 3,
+    "blind": true,
+    "pairwise": true,
+    "regression": true
+  },
+  "output_policy": {
+    "candidate_outputs": "outputs/candidates/",
+    "single_scorecard": "outputs/scorecards/",
+    "pairwise_report": "outputs/pairwise/",
+    "regression_report": "outputs/regression/",
+    "leaderboard": "outputs/leaderboard/"
+  }
+}

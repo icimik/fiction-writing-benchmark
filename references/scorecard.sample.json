@@ -1,0 +1,40 @@
+{
+  "benchmark_id": "fwb-v1",
+  "task_id": "scene-001",
+  "task_family": "scene",
+  "model_id": "model-a",
+  "prompt_version": "v1",
+  "judge_version": "judge-v1",
+  "evidence_policy": "strict-blind",
+  "scores": {
+    "task_adherence": 4,
+    "constraint_adherence": 5,
+    "narrative_coherence": 4,
+    "character_voice": 3,
+    "setting_consistency": 4,
+    "language_quality": 4,
+    "creative_effect": 3,
+    "editability": 4
+  },
+  "weighted_total": 82,
+  "hard_fail": false,
+  "severity": {
+    "p0": 0,
+    "p1": 1,
+    "p2": 2
+  },
+  "issues": [
+    {
+      "severity": "P1",
+      "axis": "character_voice",
+      "location": "paragraph 2",
+      "evidence": "人物说话略显解释化，和前文克制语气不完全一致。",
+      "suggestion": "压缩对白长度，去掉解释性句子。"
+    }
+  ],
+  "verdict": "pass",
+  "notes": {
+    "inference": false,
+    "judge_notes": "场景完成度正常，结尾留钩子有效。"
+  }
+}

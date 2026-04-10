@@ -1,0 +1,48 @@
+{
+  "benchmark_id": "fwb-v1",
+  "task_id": "whole-work-001",
+  "task_family": "whole_work",
+  "model_id": "model-a",
+  "prompt_version": "v1",
+  "judge_version": "judge-v1",
+  "evidence_policy": "strict-blind",
+  "scores": {
+    "task_adherence": 5,
+    "constraint_adherence": 5,
+    "narrative_coherence": 5,
+    "character_voice": 5,
+    "setting_consistency": 5,
+    "language_quality": 4,
+    "creative_effect": 4,
+    "editability": 4
+  },
+  "weighted_total": 96,
+  "hard_fail": false,
+  "severity": {
+    "p0": 0,
+    "p1": 0,
+    "p2": 2
+  },
+  "issues": [
+    {
+      "severity": "P2",
+      "axis": "language_quality",
+      "location": "early chapters",
+      "evidence": "个别早段略多解释温度。",
+      "suggestion": "若继续修，只做校样级轻量减法。"
+    }
+  ],
+  "verdict": "pass",
+  "publish_ready": true,
+  "stop_rewrite": true,
+  "overall_unity": 5,
+  "reader_payoff": 4,
+  "major_strengths": [
+    "账单、表格、工时、药瓶与床位卡形成稳定物件链。",
+    "章尾收束清楚，终稿气质统一。"
+  ],
+  "major_risks": [
+    "个别早段仍略暖，但已不构成发布风险。"
+  ],
+  "final_judgment": "可发布，正文停改"
+}

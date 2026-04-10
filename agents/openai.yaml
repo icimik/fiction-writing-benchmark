@@ -1,0 +1,7 @@
+interface:
+  display_name: "Fiction Writing Benchmark"
+  short_description: "虚构文学生成结果的基准化评测"
+  default_prompt: "Use $fiction-writing-benchmark to score these fiction outputs and produce a benchmark report."
+
+policy:
+  allow_implicit_invocation: true

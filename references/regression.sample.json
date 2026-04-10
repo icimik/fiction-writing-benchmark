@@ -1,0 +1,25 @@
+{
+  "record_type": "regression",
+  "benchmark_id": "fwb-v1",
+  "run_id": "reg-20260410-001",
+  "task_family": "continuation",
+  "baseline_model_id": "model-a",
+  "candidate_model_id": "model-b",
+  "baseline_version": "v1",
+  "candidate_version": "v2",
+  "delta_total": 4.8,
+  "delta_pass_rate": 0.12,
+  "delta_p0_rate": -0.05,
+  "delta_axis_means": {
+    "task_adherence": 0.4,
+    "constraint_adherence": 0.2,
+    "narrative_coherence": 0.5,
+    "character_voice": 0.3,
+    "setting_consistency": 0.1,
+    "language_quality": 0.6,
+    "creative_effect": 0.2,
+    "editability": 0.1
+  },
+  "verdict": "improved"
+}
+
